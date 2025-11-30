@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Cài đặt Locket DNS</title>
+    <style>
+        :root {
+            --primary-color: #007AFF; /* Màu xanh chuẩn iOS */
+            --bg-color: #F2F2F7;
+            --card-bg: #FFFFFF;
+            --text-color: #1C1C1E;
+            --secondary-text: #8E8E93;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        .icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #FFD60A, #FF9F0A);
+            border-radius: 18px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            color: white;
+            box-shadow: 0 4px 10px rgba(255, 159, 10, 0.3);
+        }
+
+        h1 {
+            font-size: 24px;
+            margin: 0 0 10px;
+            font-weight: 700;
+        }
+
+        p {
+            font-size: 15px;
+            color: var(--secondary-text);
+            margin: 0 0 25px;
+            line-height: 1.5;
+        }
+
+        .btn {
+            display: block;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 17px;
+            padding: 14px;
+            border-radius: 14px;
+            transition: opacity 0.2s;
+            box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+        }
+
+        .btn:active {
+            opacity: 0.7;
+        }
+
+        .instructions {
+            text-align: left;
+            background-color: var(--card-bg);
+            border-radius: 14px;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        .instructions h3 {
+            margin-top: 0;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .step {
+            display: flex;
+            margin-bottom: 12px;
+            align-items: flex-start;
+        }
+
+        .step-num {
+            background-color: #E5E5EA;
+            color: var(--text-color);
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .note {
+            margin-top: 20px;
+            font-size: 12px;
+            color: var(--secondary-text);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="icon">🛡️</div>
+            <h1>Locket DNS Only</h1>
+            <p>Chặn quảng cáo & Giữ Locket Gold.<br>Không hiện icon trên màn hình chính.</p>
+            
+            <a href="locket.mobileconfig" class="btn">Tải xuống cấu hình</a>
+        </div>
+
+        <div class="instructions">
+            <h3>Hướng dẫn cài đặt:</h3>
+            <div class="step">
+                <div class="step-num">1</div>
+                <div>Nhấn nút <b>Tải xuống</b> ở trên và chọn <b>Cho phép (Allow)</b>.</div>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <div>Vào <b>Cài đặt (Settings)</b> trên iPhone.</div>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <div>Chọn mục <b>Đã tải về hồ sơ (Profile Downloaded)</b> ở phía trên cùng.</div>
+            </div>
+            <div class="step">
+                <div class="step-num">4</div>
+                <div>Nhấn <b>Cài đặt (Install)</b> ở góc phải.</div>
+            </div>
+        </div>
+
+        <div class="note">
+            Lưu ý: Nếu máy báo "Hồ sơ chưa được ký" (Unsigned Profile) là bình thường vì đây là bản chỉnh sửa cá nhân.
+        </div>
+    </div>
+
+</body>
+</html>
